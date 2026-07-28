@@ -9,7 +9,7 @@ export const personal = {
   resumeUrl: "/resume/Harihar_Nayak_Resume.pdf",
   tagline: "I build production-grade web applications that stay up at 3 a.m. so someone else doesn't have to.",
   summary:
-    "Full Stack Engineer with 3.5+ years designing, shipping, and operating production software on Node.js, Express.js, and React.js. Recent work cut a critical API's response time from 800ms to 250ms and kept a 1,000+ user platform at 99.9% uptime.",
+    "Full Stack Engineer with 3.8+ years designing, shipping, and operating production software on Node.js, Express.js, and React.js. Recent work cut a critical API's response time from 800ms to 250ms and kept a 1,000+ user platform at 99.9% uptime.",
   objective:
     "Looking for a Full Stack / Backend-leaning Engineer role where I can own services end-to-end — from schema design to the dashboard that renders the data.",
   currentlyLearning: [
@@ -27,7 +27,7 @@ export const personal = {
 };
 
 export const stats = [
-  { label: "Years Experience", value: 3.5, suffix: "+" },
+  { label: "Years Experience", value: 3.8, suffix: "+" },
   { label: "Uptime Maintained", value: 99.9, suffix: "%" },
   { label: "API Latency Cut", value: 70, suffix: "%" },
   { label: "Active Users", value: 1000, suffix: "+" },
@@ -70,7 +70,7 @@ export const experience = [
   {
     company: "Nexus Technoware Solution Pvt. Ltd.",
     role: "MERN Stack Developer",
-    duration: "Apr 2024 — Feb 2026",
+    duration: "Apr 2024 — July 2026",
     location: "Bhubaneswar, Odisha",
     points: [
       "Designed, built, and maintained end-to-end full-stack applications on MongoDB, Express.js, React.js, and Node.js, supporting 1,000+ active users at 99.9% uptime.",
